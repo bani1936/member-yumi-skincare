@@ -4,6 +4,7 @@ import { PRODUCTS } from '@/lib/products';
 
 const HOW_TO_USE_ICONS = { cup: GlassWater, clock: Clock, calendar: Calendar } as const;
 import { USAGE_SEQUENCES } from '@/lib/usage-sequences';
+import { getActiveGiftCampaigns } from '@/lib/giftTiers';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { ImageWithFallback } from '@/components/ui/ImageWithFallback';
@@ -25,6 +26,19 @@ const CATEGORY_LABELS: Record<string, string> = {
 
 // 全站共用促銷活動明細（商品詳情頁點擊促銷提示行時彈出）
 const PROMO_CAMPAIGNS = [
+  {
+    id: 'anniversary27',
+    label: '【27th週年慶】限定贈禮｜滿額送精品登機箱、輕奢美妝包，還有更多好禮！',
+    title: '【27th週年慶】限定贈禮',
+    date: '2026/10/19－2026/11/18',
+    items: [
+      '滿額贈｜訂單滿 19,000 PV 送 安瓶保養組1組',
+      '滿額贈｜訂單滿 30,000 PV 送 安瓶保養組2組',
+      '滿額贈｜訂單滿 88,000 PV 送 安瓶保養組4組、120ml噴液任選1瓶',
+      '滿額贈｜訂單滿 120,000 PV 送 安瓶保養組10組（達成任務再加贈10組）、輕奢緞光美妝包1個、120ml噴液任選1瓶、38修護柔敏膠原凝露1瓶',
+      '滿額贈｜訂單滿 NT$ 298,000 送 安瓶保養組20組（達成任務再加贈20組）、璀璨啟程精品登機箱1個、38修護柔敏膠原凝露1瓶、系列保養沙龍組1套',
+    ],
+  },
   {
     id: 'newcustomer',
     label: '【新客滿額贈】滿額加贈安瓶保養組，買越多送越多！',
@@ -213,7 +227,13 @@ export default function ProductDetail() {
             >
               <div className="text-sm font-bold mb-1.5" style={{ color: '#C0527A' }}>全館活動</div>
               <div className="text-sm leading-loose" style={{ color: '#5a4632' }}>全館單筆訂單滿 $3,000 免運</div>
-              {PROMO_CAMPAIGNS.map((campaign) => (
+              {PROMO_CAMPAIGNS.filter((campaign) => {
+                // 檔期限定活動生效時，取代新客滿額贈（與購物車規則一致）
+                const baseActive = getActiveGiftCampaigns().find((c) => c.group === 'base')?.id;
+                if (campaign.id === 'anniversary27') return baseActive === 'anniversary27';
+                if (campaign.id === 'newcustomer') return baseActive === 'newCustomer';
+                return true;
+              }).map((campaign) => (
                 <div
                   key={campaign.id}
                   onClick={() => setActiveCampaign(campaign)}
