@@ -141,7 +141,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
   },
   {
     id: 'bust',
-    name: '美胸系列',
+    name: 'UP美胸系列',
     icon: '💄',
     description: '提升胸部線條與彈性'
   }
@@ -1234,38 +1234,44 @@ export const PRODUCTS: Product[] = [
     series: '晶亮系列',
     price: 3100,
     memberPrice: 2780,
-    description: '水解黑桑果能收斂肌膚、使肌膚具有防護力',
+    description: '能收斂肌膚、使肌膚具有防護力',
     featured: true,
     featuredOrder: 5,
     image: '/14.jpg',
-    benefits: ['敏感酒糟', '黑桑果', '美白'],
+    benefits: ['山藥', '人蔘', '防護'],
     size: '標準',
     volume: '30ml',
     pv: 2250,
-    usage: '肌膚美白，減少黑色素形成，減緩肌膚老化，對抗暗沉蠟黃膚色。',
-    ingredients: '水解黑桑果、去離子水、玻尿酸、人蔘萃取液',
-    instructions: '早晚潔膚後，擦完D5後取適量D6塗抹全臉，快速均勻勿拍打按摩。',
-    storage: '存放於陰涼乾燥處，避免陽光直射及潮濕環境。'
+    usage: '能收斂肌膚、使肌膚具有防護力。',
+    ingredients: '山藥萃取、金縷梅萃取、人蔘萃取液、海帶萃取',
+    instructions: '接續D5取適量塗抹於臉上，快速均勻塗抹，請勿拍打按摩。',
+    storage: '存放於陰涼乾燥處，避免陽光直射及潮濕環境。',
+    precautions: [
+      '人蔘富含人生皂苷，能深入肌底激活細胞，提升肌膚代謝力，塗抹在肌膚上能快速形成一層「隱形防護層」，有效隔離外界刺激（如污染、灰塵、紫外線等），提升肌膚自我防禦力。'
+    ]
   },
   {
     id: 'd7-晶亮-m',
     productNumber: 'D7',
-    productTitle: '晶亮修護精華液',
-    name: 'D7-晶亮修護精華液',
+    productTitle: '晶亮修護精華噴液',
+    name: 'D7-晶亮修護精華噴液',
     category: 'brightening',
     series: '晶亮系列',
     price: 3100,
     memberPrice: 2780,
-    description: '噴霧方便，隨時修護',
+    description: '有助肌膚補水，隨時保濕',
     image: '/03.jpg',
     benefits: ['燕麥', '屏障'],
     size: '標準',
     volume: '120ml',
     pv: 2250,
     usage: '有助肌膚補水，隨時保濕、維持肌膚水嫩光滑，白天防曬後仍可進行補水保濕。',
-    ingredients: '燕麥萃取、去離子水、玻尿酸',
-    instructions: '於所有保養品、彩妝品後使用，每3~4小時補充一次，距離臉部約15~20公分，讓噴霧散射出的幅度更廣，較能均勻吸收。請勿拍打肌膚，讓噴液自然吸收。',
-    storage: '存放於陰涼乾燥處，避免陽光直射及潮濕環境。'
+    ingredients: '去離子水、燕麥萃取、蘆薈萃取',
+    instructions: '於所有保養品、彩妝品前後使用，每3-4小時補充一次，距離臉部15-20公分，讓噴霧散射出的幅度更廣，才能均勻吸收，勿拍打肌膚，讓噴液自然吸收。',
+    storage: '存放於陰涼乾燥處，避免陽光直射及潮濕環境。',
+    precautions: [
+      '燕麥萃取對乾癢、換季敏感、皮膚緊繃感具有良好緩解效果，保濕力持久且不黏膩，加強角質層屏障，多醣與蛋白質結構可吸附水分，增加角質層含水量。'
+    ]
   },
   {
     id: 'D8-10',
@@ -1515,12 +1521,15 @@ export const PRODUCTS: Product[] = [
     series: '特殊系列',
     price: 950,
     memberPrice: 850,
-    description: '玉瑰爡角質，清潔修護',
-    image: '/22.jpg',
-    benefits: ['玉瑰爡', '角質', '清潔'],
+    description: '溫和代謝老廢角質，柔順平滑',
+    image: '/special-21-rose.jpg',
+    benefits: ['玫瑰', '角質', '柔順'],
     size: '標準',
     volume: '80ml',
-    pv: 680
+    pv: 680,
+    usage: '溫和代謝老廢角質，使肌膚回復柔順平滑。',
+    ingredients: '蘆薈液汁萃取、玫瑰萃取液',
+    instructions: '用於潔膚後，一週最多可使用兩次，並搭配系列保養。'
   },
   {
     id: 'special-1',
@@ -1606,12 +1615,18 @@ export const PRODUCTS: Product[] = [
     series: '特殊系列',
     price: 3100,
     memberPrice: 2780,
-    description: '精緻美瞳，修護眼周',
+    description: '形成保濕鎖水保護層，使眼周水嫩',
     image: '/01.jpg',
-    benefits: ['精緻', '美瞳', '眼周'],
+    benefits: ['歐錦葵', '銀耳', '眼周'],
     size: '標準',
     volume: '30ml',
-    pv: 2250
+    pv: 2250,
+    usage: '在眼周肌膚外層形成保濕鎖水的保護層，減少肌膚乾澀、使肌膚恢復水嫩。',
+    ingredients: '歐錦葵花萃取、銀耳萃取液',
+    instructions: '可每日使用，並且搭配系列保養品。',
+    precautions: [
+      '歐錦葵花萃取含有類黃酮與維他命C等抗氧化成分，能幫助對抗自由基傷害，平滑肌膚並延緩肌膚老化現象，提升肌膚防禦力。'
+    ]
   },
   {
     id: 'special-8',
@@ -1692,15 +1707,21 @@ export const PRODUCTS: Product[] = [
     productTitle: 'UP活絡喚醒乳',
     name: 'UP活絡喚醒乳',
     category: 'bust',
-    series: '美胸系列',
+    series: 'UP美胸系列',
     price: 4430,
     memberPrice: 3980,
-    description: '活絡喚醒，提升紋理',
+    description: '能飽滿、彈力、活化肌膚',
     image: '/03.jpg',
-    benefits: ['活絡', '喚醒', '提升'],
+    benefits: ['洋甘菊', '活絡', '彈力'],
     size: '標準',
     volume: '120ml',
-    pv: 3383
+    pv: 3383,
+    usage: '能飽滿、彈力、活化肌膚，回復肌膚彈性，美化胸部肌膚。',
+    ingredients: '透明質酸、洋甘菊萃取、山藥萃取',
+    instructions: '每天早晚使用，均勻塗抹於胸部，晚上洗澡後可搭配按摩手法。',
+    precautions: [
+      '洋甘菊萃取幫助受損肌膚恢復健康屏障，並透過抗氧化作用維持肌膚彈性，守護膠原蛋白，減緩流失的「隱形防護盾」。'
+    ]
   },
   {
     id: 'bust-2',
@@ -1708,15 +1729,21 @@ export const PRODUCTS: Product[] = [
     productTitle: 'UP定點精華液',
     name: 'UP定點精華液',
     category: 'bust',
-    series: '美胸系列',
+    series: 'UP美胸系列',
     price: 3320,
     memberPrice: 2980,
-    description: '定點精華，集中修護',
+    description: '幫助肌膚回復彈性、補水潤澤',
     image: '/01.jpg',
-    benefits: ['定點', '精華', '集中'],
+    benefits: ['玻尿酸', 'B5', '潤澤'],
     size: '標準',
     volume: '30ml',
-    pv: 2533
+    pv: 2533,
+    usage: '幫助會移動的脂肪回復彈性，維持肌膚彈性、補水、潤澤肌膚。',
+    ingredients: '玻尿酸、蘆薈葉汁萃取、維他命B5、歐錦葵花萃取液',
+    instructions: '用於活絡喚醒乳後，不需等吸收，每天早晚使用，均勻塗抹於胸部，晚上洗澡後可搭配按摩手法。',
+    precautions: [
+      '維他命B5是一種極度溫和、親膚性極佳的成分，分子非常小，能直接穿透角質層為肌底解渴。'
+    ]
   },
   {
     id: 'bust-3',
@@ -1724,15 +1751,21 @@ export const PRODUCTS: Product[] = [
     productTitle: 'UP緊實精華液',
     name: 'UP緊實精華液',
     category: 'bust',
-    series: '美胸系列',
+    series: 'UP美胸系列',
     price: 3320,
     memberPrice: 2980,
-    description: '緊實提升，修護保護',
+    description: '緊俏、豐潤肌膚、使肌膚水嫩',
     image: '/01.jpg',
-    benefits: ['緊實', '提升', '修護'],
+    benefits: ['玻尿酸', '銀杏', '緊俏'],
     size: '標準',
     volume: '30ml',
-    pv: 2533
+    pv: 2533,
+    usage: '緊俏、豐潤肌膚、使肌膚水嫩。',
+    ingredients: '去離子水、玻尿酸、銀杏萃取液',
+    instructions: '用於定點精華液後，不需等吸收，每天早晚使用，均勻塗抹於胸部，晚上洗澡後可搭配按摩手法。',
+    precautions: [
+      '銀杏萃取液減少膠原蛋白流失，促進肌膚微循環與角質代謝，賦予肌膚透明光澤，改善暗沉。'
+    ]
   },
 
   // 精油系列
@@ -1819,12 +1852,15 @@ export const PRODUCTS: Product[] = [
     series: '清潔系列',
     price: 1540,
     memberPrice: 1380,
-    description: '亮采99金卸妝，溫和清潔',
+    description: '鳳梨酵素溫和軟化角質，清潔並帶出彩妝',
     image: '/03.jpg',
-    benefits: ['卸妝', '清潔', '溫和'],
+    benefits: ['鳳梨酵素', '卸妝', '溫和'],
     size: '小',
     volume: '120ml',
-    pv: 1173
+    pv: 1173,
+    usage: '天然鳳梨萃取，可溫和軟化角質中的角蛋白，清潔中帶出彩妝，使臉上妝容完全卸除。',
+    ingredients: '鳳梨酵素萃取',
+    instructions: '使用於彩妝品後卸妝，並搭配潔顏蜜及系列保養品。'
   },
   {
     id: '22-large',
@@ -1835,12 +1871,15 @@ export const PRODUCTS: Product[] = [
     series: '清潔系列',
     price: 3200,
     memberPrice: 2980,
-    description: '亮采99金卸妝，溫和清潔',
+    description: '鳳梨酵素溫和軟化角質，清潔並帶出彩妝',
     image: '/05.jpg',
-    benefits: ['卸妝', '清潔', '溫和'],
+    benefits: ['鳳梨酵素', '卸妝', '溫和'],
     size: '大',
     volume: '500ml',
-    pv: 2533
+    pv: 2533,
+    usage: '天然鳳梨萃取，可溫和軟化角質中的角蛋白，清潔中帶出彩妝，使臉上妝容完全卸除。',
+    ingredients: '鳳梨酵素萃取',
+    instructions: '使用於彩妝品後卸妝，並搭配潔顏蜜及系列保養品。'
   },
   {
     id: '23-small',
@@ -1851,12 +1890,15 @@ export const PRODUCTS: Product[] = [
     series: '清潔系列',
     price: 1540,
     memberPrice: 1380,
-    description: '亮采99金潔顏，深層清潔',
+    description: '木瓜酵素溫和潔顏，不刺激',
     image: '/03.jpg',
-    benefits: ['潔顏', '清潔', '深層'],
+    benefits: ['木瓜', '潔顏', '溫和'],
     size: '小',
     volume: '120ml',
-    pv: 1173
+    pv: 1173,
+    usage: '天然木瓜果萃取，富含維生素C，能製造使肌膚緊緻的膠原，清潔過程中不刺激，木瓜酵素能分解皮溝與皮丘間隱藏之髒污，不使皮膚因清潔不足或過度清潔產生不適感。',
+    ingredients: '木瓜果萃取',
+    instructions: '使用於早晚潔膚，並搭配系列保養品。'
   },
   {
     id: '23-large',
@@ -1867,12 +1909,15 @@ export const PRODUCTS: Product[] = [
     series: '清潔系列',
     price: 3200,
     memberPrice: 2980,
-    description: '亮采99金潔顏，深層清潔',
+    description: '木瓜酵素溫和潔顏，不刺激',
     image: '/05.jpg',
-    benefits: ['潔顏', '清潔', '深層'],
+    benefits: ['木瓜', '潔顏', '溫和'],
     size: '大',
     volume: '500ml',
-    pv: 2533
+    pv: 2533,
+    usage: '天然木瓜果萃取，富含維生素C，能製造使肌膚緊緻的膠原，清潔過程中不刺激，木瓜酵素能分解皮溝與皮丘間隱藏之髒污，不使皮膚因清潔不足或過度清潔產生不適感。',
+    ingredients: '木瓜果萃取',
+    instructions: '使用於早晚潔膚，並搭配系列保養品。'
   },
 
   // 安瓶保養組
