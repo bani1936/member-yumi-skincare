@@ -26,7 +26,7 @@ const CATEGORY_MAP: Record<string, string> = {
   '晶亮系列': 'brightening',
   'Q彈精緻系列': 'elasticity',
   '特殊系列': 'special',
-  '美胸系列': 'bust',
+  'UP美胸系列': 'bust',
   '精油系列': 'essential-oil',
   '清潔系列': 'cleaning',
 };
@@ -40,7 +40,7 @@ const DISPLAY_CATEGORIES = [
   '晶亮系列',
   'Q彈精緻系列',
   '特殊系列',
-  '美胸系列',
+  'UP美胸系列',
   '精油系列',
   '清潔系列',
 ];

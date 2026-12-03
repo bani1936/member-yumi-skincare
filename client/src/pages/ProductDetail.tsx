@@ -19,7 +19,7 @@ const CATEGORY_LABELS: Record<string, string> = {
   'brightening': '晶亮系列',
   'elasticity': 'Q彈精緻系列',
   'special': '特殊系列',
-  'bust': '美胸系列',
+  'bust': 'UP美胸系列',
   'essential-oil': '精油系列',
   'cleaning': '清潔系列',
 };
